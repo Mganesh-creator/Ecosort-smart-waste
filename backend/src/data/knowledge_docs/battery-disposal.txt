@@ -1,0 +1,13 @@
+Battery Disposal Guidelines
+
+Batteries should never be thrown in regular household trash or dry recycling bins. They contain heavy metals such as lead, cadmium, mercury, and lithium that can leak into soil and groundwater, causing serious environmental contamination and fire hazards in waste facilities.
+
+Types of batteries and disposal methods:
+1. Single-use alkaline batteries (AA, AAA, 9V) - In many regions these can go in general trash, but it is best practice to recycle them at designated battery collection points found in supermarkets, electronics stores, and municipal facilities.
+2. Rechargeable batteries (Li-ion, NiMH, NiCd) - Must always be recycled separately. Tape the terminals before disposal to prevent short-circuiting and fire risk.
+3. Car batteries (lead-acid) - Must be returned to an auto parts store or certified recycler; retailers are often legally required to accept them.
+4. Button cell batteries (used in watches, hearing aids) - Recycle at electronics or pharmacy drop-off points due to mercury content.
+
+Never puncture, burn, or crush batteries. If a battery is swollen, leaking, or damaged, place it in a non-flammable container and take it to a hazardous waste facility immediately.
+
+Many electronics retailers and e-waste collection centers accept batteries for free as part of extended producer responsibility programs.

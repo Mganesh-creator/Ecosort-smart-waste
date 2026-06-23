@@ -1,0 +1,56 @@
+{
+  "Plastic": {
+    "disposalInstructions": "Rinse the item to remove food/liquid residue. Check for the recycling code (1-7) on the bottom. Place in the dry/recyclable waste bin. Do NOT mix with wet waste.",
+    "recyclingSuggestions": [
+      "PET bottles (code 1) and HDPE containers (code 2) are widely recyclable — take to a local recycling center or municipal collection point.",
+      "Avoid single-use plastics where possible; switch to reusable alternatives.",
+      "Flatten bottles to save space and reduce transport emissions."
+    ],
+    "environmentalImpact": "Plastic can take 450+ years to decompose in landfills and is a major source of ocean microplastic pollution. Recycling 1 ton of plastic saves approx. 5,774 kWh of energy."
+  },
+  "Paper": {
+    "disposalInstructions": "Keep paper dry and free of food contamination. Remove plastic windows from envelopes. Place in the dry/recyclable waste bin.",
+    "recyclingSuggestions": [
+      "Cardboard should be flattened before recycling.",
+      "Shredded paper can often be composted if uncoated.",
+      "Avoid recycling greasy/food-stained paper (e.g. pizza boxes) — compost instead."
+    ],
+    "environmentalImpact": "Recycling 1 ton of paper saves about 17 trees, 7,000 gallons of water, and reduces landfill methane emissions."
+  },
+  "Glass": {
+    "disposalInstructions": "Rinse thoroughly. Separate by color if your local facility requires it. Place in a designated glass recycling bin — never with general dry waste due to breakage risk.",
+    "recyclingSuggestions": [
+      "Glass is 100% recyclable indefinitely without quality loss.",
+      "Reuse glass jars for storage before recycling.",
+      "Broken glass should be wrapped safely before disposal."
+    ],
+    "environmentalImpact": "Recycled glass reduces related air pollution by 20% and water pollution by 50% compared to producing new glass."
+  },
+  "Metal": {
+    "disposalInstructions": "Rinse cans/containers. Crush if possible to save space. Place in the dry/recyclable metal waste stream.",
+    "recyclingSuggestions": [
+      "Aluminium cans are infinitely recyclable.",
+      "Scrap metal can often be sold to local scrap dealers.",
+      "Separate aerosol cans — they may need special handling if not fully empty."
+    ],
+    "environmentalImpact": "Recycling aluminium uses 95% less energy than producing it from raw bauxite ore."
+  },
+  "Organic": {
+    "disposalInstructions": "Place in a wet waste / compost bin. Avoid mixing with plastic packaging. Home composting is ideal for fruit/vegetable peels.",
+    "recyclingSuggestions": [
+      "Start a home compost bin for kitchen scraps and garden waste.",
+      "Community composting programs accept organic waste in many cities.",
+      "Avoid sending meat/dairy to compost unless your facility supports it."
+    ],
+    "environmentalImpact": "Organic waste in landfills produces methane, a greenhouse gas 25x more potent than CO2. Composting cuts these emissions significantly."
+  },
+  "E-Waste": {
+    "disposalInstructions": "NEVER place in regular trash. Take to a certified e-waste collection center or manufacturer take-back program. Wipe personal data from devices first.",
+    "recyclingSuggestions": [
+      "Many electronics retailers offer free e-waste drop-off/take-back programs.",
+      "Batteries should be removed and recycled separately (see battery disposal guidance).",
+      "Working electronics can be donated instead of discarded."
+    ],
+    "environmentalImpact": "E-waste contains toxic materials like lead, mercury, and cadmium that contaminate soil and groundwater if landfilled. It also contains recoverable gold, silver, and copper."
+  }
+}

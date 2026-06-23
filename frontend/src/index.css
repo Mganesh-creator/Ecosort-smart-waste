@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper text-ink font-body antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.moss.DEFAULT');
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-mist rounded-card;
+  }
+  .btn-primary {
+    @apply bg-moss text-paper font-semibold px-5 py-2.5 rounded-card hover:bg-moss-deep transition-colors disabled:bg-mist disabled:text-ink/40 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-transparent border border-ink/15 text-ink font-medium px-5 py-2.5 rounded-card hover:border-moss hover:text-moss transition-colors;
+  }
+  .label-eyebrow {
+    @apply font-mono text-xs tracking-wide uppercase text-ink/50;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
